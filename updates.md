@@ -4,7 +4,7 @@
 - dynamic script imports and execution
 - documentation started, not yet finished
 
-## Version 1.0.1 (WIP)
+## Version 1.1.0
 - debugging messages for pattern matching (set debug to True when running ```match()```)
 - returns with statuscode
     - 0 = everythings fine
